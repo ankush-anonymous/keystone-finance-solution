@@ -46,6 +46,7 @@ export default function Navbar() {
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/services", label: "Services" },
+    { href: "https://leadsenseicapital.com/vijay-dhanrajani/", label: "for US Inquiry" },
     { href: "/industries", label: "Industries" },
     { href: "/about", label: "About Us" },
   ]
