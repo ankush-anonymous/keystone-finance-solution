@@ -10,7 +10,7 @@ export default function HeroSection() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <Image
-          src="/images/keystone-main-banner.png"
+          src="/images/keystone_banner.jpeg"
           alt="Happy family moving into new home"
           fill
           className="object-cover object-[20%] sm:object-center"
